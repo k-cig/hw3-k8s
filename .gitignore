@@ -1,0 +1,13 @@
+# Secrets are never committed (the Secret is created with kubectl, see README).
+.env
+.env.*
+*secret*.yaml
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store

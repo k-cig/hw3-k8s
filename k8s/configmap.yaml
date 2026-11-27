@@ -1,0 +1,10 @@
+# Settings outside the image (in Compose these were under "environment:").
+# No passwords here: those go into the Secret.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  APP_GREETING: "Merhaba"
+  REDIS_HOST: "redis"        # the Service name of Redis (see redis.yaml)
+  REDIS_PORT: "6379"
